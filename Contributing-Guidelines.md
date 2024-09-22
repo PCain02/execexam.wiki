@@ -1,4 +1,8 @@
-# Contributing Guidelines
+# For Contributors
+
+## Welcome
+
+Welcome to the `Contributors Guide` for Execexam!
 
 ## Getting Started
 
@@ -9,6 +13,8 @@ To set up a development environment for `execexam`, first clone the Execexam rep
 `git clone git@github.com:GatorEducator/execexam.git`
 
 Then, in your copy of `execexam`, run poetry install. This will install all of Execexam's runtime and development dependencies. Now, you can begin to contribute to the GatorGrade project following the guidelines below.
+
+## Links to Resources
 
 ## Contributing Changes
 
@@ -33,6 +39,7 @@ If you have already done this, have made additional changes, and would like to t
 Then, you can proceed with building and installing a new Execexam archive.
 
 ### Running the Test Suite
+
 You should also test that your changes have not caused any regressions in the Execexam system. You can do this by running:
 
 `poetry run task test`
@@ -51,6 +58,26 @@ Should be 50 characters or less (soft limit - exceptions include co-author or fu
 Should be in the imperative mood
 Should be void of all grammatical and spelling mistakes
 
-### Submitting Changes For Review
+### Pull Requests
 
 Once you have finished making and committing your changes to your branch, you should [create a pull request](https://docs.github.com/en/get-started/quickstart/github-flow#create-a-pull-request) so that others can review your changes. Before creating a pull request, make sure that the last commit in your branch produced a passing build in GitHub Actions. When you create a pull request, please make sure to fill out all portions of the template.
+
+### Bug Reports
+
+Please submit your bug reports using the [GitHub Issue Tracker](https://github.com/GatorEducator/execexam/issues). Use the bug template for submission guidelines.
+
+### Feature Suggestions
+
+Please submit your feature suggestions using the [GitHub Issue Tracker](https://github.com/GatorEducator/execexam/issues). Use the feature request template for submission guidelines.
+
+## Code of Conduct
+
+Please refer to our `CODE_OF_CONDUCT.md` for our guidelines on conduct.
+
+## Thank You
+
+Big thank you to everyone who has contributed to this project thus far!
+
+## Owner Information
+
+If you would like to contact the owner of this project please message @gkapfham for more information.
